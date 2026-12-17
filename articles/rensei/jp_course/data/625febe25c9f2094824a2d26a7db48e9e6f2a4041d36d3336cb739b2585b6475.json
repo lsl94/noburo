@@ -5,11 +5,12 @@
   "payment_date": "2026-11-06",
   "expiration_date": "2027-11-12",
   "total_lessons": 4,
-  "attended_lessons": 3,
-  "remaining_lessons": 1,
+  "attended_lessons": 4,
+  "remaining_lessons": 0,
   "attendance_record": [
     "2026-11-18",
     "2026-11-25",
-    "2026-12-02"
+    "2026-12-02",
+    "2026-12-17"
   ]
 }
