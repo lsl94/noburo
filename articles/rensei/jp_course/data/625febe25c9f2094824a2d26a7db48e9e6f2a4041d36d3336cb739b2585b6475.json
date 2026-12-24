@@ -2,15 +2,12 @@
   "id": 5,
   "non_renewal": false,
   "quarterly_payment": false,
-  "payment_date": "2026-11-06",
-  "expiration_date": "2027-11-12",
+  "payment_date": "2026-12-23",
+  "expiration_date": "2027-12-23",
   "total_lessons": 4,
-  "attended_lessons": 4,
-  "remaining_lessons": 0,
+  "attended_lessons": 1,
+  "remaining_lessons": 3,
   "attendance_record": [
-    "2026-11-18",
-    "2026-11-25",
-    "2026-12-02",
-    "2026-12-17"
+    "2026-12-24"
   ]
 }
